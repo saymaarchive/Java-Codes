@@ -1,0 +1,30 @@
+import java.util.Scanner;
+public class GymFit{
+public static void main(String [] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Number of Members:");
+int mem=sc.nextInt();
+for(int i=1; i<=mem; i++){
+  double rawsum=0;
+  
+System.out.println("Exercise for Member-"+i);
+int E = sc.nextInt("Exercise-"+i);
+ if(E>3){
+  System.out.println("(Can't do more than 3 exercises!)");
+  
+  }
+for(int j= 1; j<=E; j++){
+ System.out.println("Exercise-"+j+":");
+  int cal= sc.nextInt();
+  rawsum=rawsum+cal;
+  if(cal>350){
+ rawsum= rawsum +(rawsum*.5);
+  }
+  if()
+ 
+}
+
+
+}
+  }
+}

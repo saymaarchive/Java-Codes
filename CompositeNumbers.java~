@@ -1,0 +1,43 @@
+import java.util.Scanner;
+public class CompositeNumbers{
+public static void main(String[]args){
+Scanner sc= new Scanner(System.in);
+  System.out.println("Start: ");
+  int S= sc.nextInt();
+   System.out.println("End: ");
+   int E= sc.nextInt();
+
+   for(int i=S ; i<=E; i++){
+   int temp=i;
+   int count = 0;
+  if( while(temp>0)){
+     if(temp%i==0){
+     count++;
+     temp=temp/10;
+     }
+   }
+   if(count>2){
+   int absolutedifference=E-S;
+   }
+   if(absolutedifference%count==0){
+   System.out.println(i+" ");
+   System.out.println("Congratulations! The treasure is yours")
+   continue;
+   }
+   else if(absolutedifference%count!=0){
+   System.out.println(i+" ");
+     System.out.println("Close! But not quite");
+   continue;
+   }
+   else{
+   System.out.println("Too Far off!");
+   }
+   
+   }
+                      
+   }
+   }
+   }
+   
+   }
+}

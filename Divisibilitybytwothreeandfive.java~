@@ -1,0 +1,23 @@
+import java.util.Scanner;
+public class Divisibilitybytwothreeandfive{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter an Integer Number ")
+int a = sc.nextInt();
+if(a%2==0 && a%3==0 && a%5==0){
+  System.out.println("Divisible by Both");
+}
+ else if(a%2==0){
+   System.out.println("Divisible by 2 Only");
+ }
+  else if(a%3==0){
+    System.out.println("Divisible by 3 Only");
+  }
+   else if(a%5==0){
+     System.out.println("Divisible by 5 Only");
+   }
+    else{
+      System.out.println("Not Divisible");
+    }
+}
+}

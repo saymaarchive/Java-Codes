@@ -1,0 +1,39 @@
+import java.util.Scanner;
+public class ElectricityBill{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter Age: ");
+int age = sc.nextInt();
+System.out.println("Enter Electricity Consumed: ");
+int ec = sc.nextInt();
+int baseRate= 1;
+if(ec<=100){
+baseRate=5;
+}
+ else if(ec>100 && ec<201){
+    baseRate = 7;
+    }
+     else if(ec>200){
+      baseRate = 10;
+     }
+     double bill = (baseRate*ec);
+
+        if(age<18){
+         bill = bill -(bill * .20);
+        }
+      else if(age>=18 && age<=60){
+         bill= bill;
+        }
+        else if(age>60){
+         bill = bill-(bill*.10);
+        }
+    if(ec>150){
+     bill = bill+(bill*.05);
+    }
+    bill= bill+100;
+    System.out.println("Final Bill: "+bill+" Taka");
+}
+}
+
+
+
