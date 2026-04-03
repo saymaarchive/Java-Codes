@@ -1,0 +1,30 @@
+import java.util.Scanner;for()
+public class ArmstrongNumbers{
+public static void main(String[]args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter a Starting Number");
+int start = sc.nextInt();
+System.out.println("Enter an Ending Number");
+int end = sc.nextInt();
+int digit=0;
+int sum=0;
+int count=0;
+for(int i=start; i<=end; i++){
+int temp=i;
+while(temp>0){
+temp=temp/10;
+count++;
+}
+temp=i;
+for(int j=1; j<=temp; j++){
+digit=temp%10;
+sum=sum+digit^count;
+temp=temp/10;
+}
+
+if(sum==i){
+System.out.println(i);
+}
+}
+  }
+}

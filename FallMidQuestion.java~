@@ -1,0 +1,32 @@
+import java.util.Scanner;
+public class FallMidQuestion{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter a starting number");
+int a= sc.nextInt();
+System.out.println("Enter a ending number");
+int b = sc.nextInt();
+for(int i=a; i<=b; i++){
+int temp=i;
+int digit=0;
+int sum=0;
+int div=0;
+while(temp>0){
+temp= temp/10;
+}
+temp=i;
+while(temp>0){
+digit = temp%10;
+}
+sum= temp+digit;
+div = i/sum;
+if(sum==div){
+System.out.println(i+" is a Harshad Number");
+}
+}
+}
+
+  
+  }
+
+}
