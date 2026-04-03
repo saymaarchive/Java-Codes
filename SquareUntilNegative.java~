@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class SquareUntilNegative{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+while(True){
+System.out.println("Enter a number");
+int num = sc.nextInt();
+if(num<0){
+break;
+}
+int square = num*num;
+System.out.println(num+"^2"+square);
+  }
+System.out.println("PRogram stopped beacause of a negative number");
+}
+}

@@ -1,0 +1,31 @@
+import java.util.Scanner;
+public class NeovoltCity{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+int power = 40;
+int total_power= 0;
+System.out.println("Enter number of days" );
+  int n = sc.nextInt();
+  total_power = power;
+for(int i = 1; i<=n; i++){
+
+  if(n%3==0){
+  total_power=45-power;
+  }
+  else if(n%5==0){
+  total_power = power+25;
+  }
+  else{ 
+  total_power = power+10;
+  }
+  if(total_power>500){
+  total_power = power-50;
+  } 
+  if(total_power<0){
+    System.out.println("Blackout on Day "+i);
+    break;
+  }
+
+}
+  }
+}

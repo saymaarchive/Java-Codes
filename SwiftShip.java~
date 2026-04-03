@@ -1,0 +1,47 @@
+import java.util.Scanner;
+public class SwiftShip{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter weight: ");
+int w = sc.nextInt();
+System.out.println("Enter distance: ");
+int d = sc.nextInt();
+System.out.println("Enter priority level: ");
+int p = sc.nextInt();
+double cost = 0;
+
+if(w<=2){
+cost=50;
+}
+else if(2<w<=10){
+cost =100;
+}
+else if(w>10){
+cost =200;
+}
+if(d>500){
+cost=cost+(cost*20)/100;
+}
+else if(d<=100){
+cost=cost-(cost*5)/100;
+}
+if(p=1){
+cost=cost;
+}
+else if(p=2){
+cost=cost+50;
+}
+else if(p=3){
+cost=cost+150;
+}
+if(w>15){
+System.out.println( "Invalid: Package too heavy for Emergency");
+}
+if(cost>300){
+cost=cost-(cost*10)/100;
+}
+System.out.println("Total Shipping Cost: "+cost+" Taka")
+
+
+}
+}

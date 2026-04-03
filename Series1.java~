@@ -1,0 +1,10 @@
+import java.util.Scanner;
+public class Series1{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+for(int i=24; i<=-6; i+=6){
+ System.out.print(i);
+}
+  }
+
+}

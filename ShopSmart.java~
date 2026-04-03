@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class ShopSmart{
+public static void main(String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter number of Days: ");
+int day = sc,nextInt();
+for(int i= 1; i<=day; i++){
+  int totalsales = 0;
+System.out.println("Enter sales for Day "+i);
+for(int j=1; i<=3; j++){
+  int sales = sc.nextInt();
+  totalsales += sales;
+}
+if(totalsales>=500){
+totalsales = totalsales + (totalsales*.10);
+}
+else if(totalsales>=200){
+totalsales = totalsales+(totalsales*.05);
+}
+else if(totalsales>=100){
+totalsales = totalsales+(totalsales*.02);
+}
+System.out.println("Day "+i+" Total sales with Tax:"+totalsales);
+
+}
+  
+  }
+}
